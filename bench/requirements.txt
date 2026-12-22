@@ -3,7 +3,7 @@
 # it up; torch goes in first from the CUDA index that matches the card, then the rest of this file.
 # llama-cpp-python builds from source with GGML_CUDA on a machine with a card (needs the CUDA toolkit).
 torch==2.14.0
-transformers==5.16.1
+transformers==5.25.0
 huggingface_hub==1.30.0
 tokenizers==0.23.2
 safetensors==0.8.0
